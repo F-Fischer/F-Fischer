@@ -26,12 +26,7 @@ Particularly interested in:
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🎹 [**ableton-copilot**](https://github.com/F-Fischer/ableton-copilot) | AI copilot for Ableton Live via MCP: music-theory-aware generators, mixing, and session tools on top of the Live Object Model. | Python · MCP |
-
-<!--
-  Uncomment once F-Fischer/wallet-ledger is public:
-
-| 💵 [**wallet-ledger**](https://github.com/F-Fischer/wallet-ledger) | USD wallet backend built on an append-only double-entry ledger: ACH deposits, holds, transfers, idempotent POSTs and reconciliation. | TypeScript · NestJS · PostgreSQL |
--->
+| 💵 [**wallet-ledger**](https://github.com/F-Fischer/wallet-ledger) | USD wallet backend built on an append-only double-entry ledger: ACH deposits, holds, transfers, idempotent POSTs and reconciliation. [Live demo](https://wallet-ledger-eta.vercel.app/demo) | TypeScript · NestJS · PostgreSQL |
 
 ## Music
 
